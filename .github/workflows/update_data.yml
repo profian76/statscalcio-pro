@@ -2,9 +2,8 @@ name: Aggiorna Dati StatsCalcio Pro
 
 on:
 schedule:
-# Esegue automaticamente ogni lunedì alle 06:00 UTC (dopo le partite del weekend)
 - cron: '0 6 * * 1'
-workflow_dispatch: # Permette anche di lanciarlo a mano dalla scheda Actions di GitHub
+workflow_dispatch:
 
 permissions:
 contents: write
